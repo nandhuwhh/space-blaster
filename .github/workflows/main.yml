@@ -53,4 +53,3 @@ jobs:
           name: SPACE-BLASTER-APK
           path: bin/*.apk
           if-no-files-found: error
-concurrency: 
